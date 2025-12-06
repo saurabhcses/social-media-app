@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/social-media-app/static/css/main.e3eda56f.css",
+    "main.js": "/social-media-app/static/js/main.6d6d7c41.js",
+    "index.html": "/social-media-app/index.html",
+    "main.e3eda56f.css.map": "/social-media-app/static/css/main.e3eda56f.css.map",
+    "main.6d6d7c41.js.map": "/social-media-app/static/js/main.6d6d7c41.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e3eda56f.css",
+    "static/js/main.6d6d7c41.js"
+  ]
+}
